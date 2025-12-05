@@ -1,0 +1,16 @@
+einops==0.4.0
+GitPython==3.1.26
+h5py==3.11.0
+matplotlib==3.8.4
+numpy==1.26.4
+pandas==2.2.2
+prettytable==3.10.0
+scikit_learn==1.5.2
+scipy==1.14.1
+torch==2.2.2
+torchvision==0.17.2
+tqdm==4.66.5
+lightgbm==4.5.0
+salesforce-merlion==1.1.1
+rrcf==0.4.4
+openpyxl==3.1.5
